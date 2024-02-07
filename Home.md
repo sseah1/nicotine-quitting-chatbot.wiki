@@ -8,6 +8,7 @@ To employ CBT and DBT techniques to help users manage cravings, emotional distre
 To create a supportive community that fosters encouragement and shared experiences among users.
 
 **Features:** Interactive CBT/DBT Sessions: Guided, interactive chat sessions based on CBT/DBT principles to help manage cravings and emotional states.
+
 **Progress Tracking:** Users can track their quitting journey, monitor progress, and visualize milestones achieved.
 
 
